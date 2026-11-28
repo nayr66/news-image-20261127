@@ -22,6 +22,10 @@ One front page summing up Friday 27 November 2026: 40 stories from 11 regions, l
 
 The layout follows the winning front-page formula of the news-image series: masthead, region bar, UTC timeline, illustrated story cards, a pin map, a colour-matched story list, and a date-check box.
 
+Type is set large enough to stay readable when the page is shrunk: short headlines, one or two lines of body per card with the source named inline, and a bold status pill on every story.
+
 Built for [make.fun](https://make.fun/?ref=pce6ysea).
 
-Stories are tagged OFFICIAL, CONFIRMED, REPORTED, ON RECORD or CLAIM, and disputed claims are attributed to their source.
+Stories are tagged OFFICIAL, CONFIRMED, REPORTED or CLAIM, and disputed claims are attributed to their source.
+
+Every story on the page happened or was first reported on Friday 27 November 2026 (any time zone); the DATE CHECK box lists the near-miss stories left out because they belong to an earlier day or had not happened yet.
